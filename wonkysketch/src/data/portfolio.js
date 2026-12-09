@@ -20,6 +20,7 @@ const items = [
   { file: "gresset_er.JPG", title: "Gresset er grønnere", technique: "Akvarellblyanter og broderi på lerret", year: 2025 },
   { file: "jeg_far_ikke.JPG", title: "Jeg får ikke helt tak på det", technique: "Akvarellblyanter på lerret", year: 2026 },
   { file: "vinklubb.JPG", title: "Vinklubb", technique: "Olje på lerret", year: 2025 },
+  { file: "himmelslott.JPG", title: "Himmelslott", technique: "Akvarellblyanter på lerret", year: 2025 },
   { file: "lsd.JPG", title: "LSD baby", technique: "Akvarellblyanter på lerret", year: 2026 },
   { file: "w_d.jpeg", title: "Willem Dafoe", technique: "Tresnitt", year: 2024 },
   { file: "bang.jpeg", title: "Bang!", technique: "Tresnitt", year: 2024 },
