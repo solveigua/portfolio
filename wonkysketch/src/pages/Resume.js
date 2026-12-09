@@ -4,8 +4,8 @@ import { AcademicCapIcon, BuildingOfficeIcon } from "@heroicons/react/24/solid";
 function Resume() {
   return (
     <div>
+      <div className="flex flex-col  max-w-4xl mx-auto">
     <a className="font-mono py-2 text-teal-700 hover:bg-teal-500 hover:text-white" href="https://www.linkedin.com/in/solveig-utheim-aune-3705341a1/" target="_blank" rel="noopener noreferrer">LinkedIn Profile</a>
-      <div className="flex flex-col ">
         <p className="font-mono text-2xl py-2"> Education and Experience </p>
         <div className="flex flex-col my-8">
           <AcademicCapIcon className="h-12 w-12 text-gray-800 place-self-end mx-36" />

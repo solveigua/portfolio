@@ -6,6 +6,7 @@ import Gallery from "../components/Gallery";
 
 function Home() {
 
+
   return (
     <div className="Home">
       <header className="Home-header">
@@ -13,11 +14,13 @@ function Home() {
       </header>
       <div className="mx-auto max-w-5xl px-4 flex flex-col ">
       <p className="font-light text-align-left">
-    Lorem ipsum dolor sit amet, consectetur adipiscing elit. In pharetra erat ac nisi viverra, in egestas sem euismod. Morbi vulputate mi pharetra, sollicitudin elit venenatis, convallis velit. Vestibulum rhoncus interdum pulvinar. Class aptent taciti sociosqu ad litora torquent per conubia nostra, per inceptos himenaeos. Ut cursus nisl et condimentum consectetur. Curabitur lectus sapien, posuere ac faucibus quis, pellentesque nec ex. Curabitur dignissim nunc at placerat lacinia.
-    Nullam sagittis tristique gravida. Morbi at arcu consectetur, fermentum urna ac, ultricies arcu. Morbi urna mi, consectetur vel dui vitae, ultrices ullamcorper neque. Phasellus purus justo, fermentum nec ligula at, porttitor pellentesque lorem. Quisque eu blandit est. Integer posuere in orci vitae mollis. Sed imperdiet ante interdum nisl tincidunt sodales. Ut tortor lorem, ullamcorper quis molestie non, elementum quis risus. Integer pharetra tempus dignissim. Aliquam sollicitudin arcu et mauris luctus rhoncus eu eget dui.
-      </p>
+      Welcome to my web page! Check out my art and projects below.
+      The shop is currently out of order, but I can be reached on instagram or email regarding orders or customs. </p>
       </div>
-
+      <p className="font-light text-gray-800 italic py-8 ">
+            pssst...Follow me on instagram:{" "}
+            <a className="text-teal-700 hover:bg-teal-500 hover:text-white" href="http://instagram.com/wonkysketch">@wonkysketch</a>
+          </p>
       <Gallery />
 
       <div className="mx-auto max-w-5xl px-4 flex flex-col mb-12">
@@ -25,20 +28,13 @@ function Home() {
           Other links
         </p>
         <div className="align-items-start">
-            <a href="http://instagram.com/wonkysketch">@wonkysketch</a>
-            <a href="http://example.com"> a link </a>
-            <a href="http://example.com"> a link </a>
+            <a className="text-teal-700 hover:bg-teal-500 hover:text-white" href="http://instagram.com/wonkysketch">@wonkysketch</a>
+            <a className="text-teal-700 hover:bg-teal-500 hover:text-white" href="https://www.tk.no/solveig-fra-kristiansund-stiller-ut-unikt-maleri-et-veldig-morsomt-og-spennende-prosjekt/s/5-51-1725042"> a link </a>
+            <a className="text-teal-700 hover:bg-teal-500 hover:text-white" href="http://tise.com"> a link </a>
 
         </div>
       </div>
-      <div className="justify-center align-center justify-items-center">
-        <footer className="relative w-full h-32 bg-[#adb0bf] ">
-          <p className="tracking-wide text-gray-800 italic pt-14 ">
-            PSST! Follow me on instagram:{" "}
-            <a href="http://instagram.com/wonkysketch">@wonkysketch</a>
-          </p>
-        </footer>
-      </div>
+
     </div>
   );
 }
