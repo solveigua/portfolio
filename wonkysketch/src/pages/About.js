@@ -18,7 +18,7 @@ function About() {
             <img className="rounded-full w-32 h-32" alt="Profile" src={profilePicture}></img>
           </motion.div>
         </div>
-        <h1 className="text-2xl font-bold tracking-tight text-gray-900 sm:text-6xl">
+        <h1 className="text-2xl font-bold sm:text-6xl">
           Solveig Aune
         </h1>
         <p className="mt-6 text-normal leading-8 text-gray-600">
