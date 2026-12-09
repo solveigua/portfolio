@@ -1,10 +1,10 @@
 import { motion } from "framer-motion";
-import profilePicture from "../images/profile-picture.jpg";
+import profilePicture from "../images/profile-picture.png";
 
 function About() {
   return (
     <>
-      <div className="text-center">
+      <div className="text-center p-4">
         <div className="inline-flex items-center justify-center ">
           <motion.div
             initial={{ opacity: 0, scale: 0.5 }}
@@ -15,15 +15,15 @@ function About() {
               ease: [0, 0.75, 0.2, 1.01],
             }}
           >
-            <img className="rounded-full w-32 h-32" src={profilePicture}></img>
+            <img className="rounded-full w-32 h-32" alt="Profile" src={profilePicture}></img>
           </motion.div>
         </div>
-        <h1 className="text-2xl font-bold tracking-tight text-gray-900 sm:text-6xl">
+        <h1 className="text-2xl font-bold sm:text-6xl">
           Solveig Aune
         </h1>
-        <p className="mt-6 text-lg leading-8 text-gray-600">
+        <p className="mt-6 text-normal leading-8 text-gray-600">
           Welcome to my portfolio website! I am a fullstack developer currently
-          taking a "gap year" in art school. <br /> I have an MSc in Computer
+         working at Tise. <br /> I have an MSc in Computer
           Science from NTNU and I like to draw.
         </p>
         <div className="mt-10 flex items-center justify-center gap-x-6">
@@ -40,6 +40,7 @@ function About() {
             Github
           </a>
         </div>
+        
       </div>
     </>
   );

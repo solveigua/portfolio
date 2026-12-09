@@ -1,28 +1,11 @@
-import background from "./background.jpg";
-import { useScroll, useTransform } from "framer-motion";
-import { ArrowDownIcon } from "@heroicons/react/24/outline";
+import React from "react";
 import { AcademicCapIcon, BuildingOfficeIcon } from "@heroicons/react/24/solid";
 
-import "./Home.css";
-import Title from "./style";
-
-import Gallery from "./Gallery";
-import Art from "./pages/Art";
-
-function Home() {
-  const { scrollYProgress } = useScroll();
-  const x = useTransform(scrollYProgress, [0, 1], [0, 600]);
-
+function Resume() {
   return (
-    <div className="Home">
-      <header className="Home-header">
-        <img src={background} className="Home-logo" alt="logo" />
-        <div className="flex">
-          <ArrowDownIcon className="h-36 w-36 text-gray-800" />
-          <Title style={{ x }}>Solveig Aune</Title>
-        </div>
-      </header>
-      <div className="flex flex-col ">
+    <div>
+      <div className="flex flex-col  max-w-4xl mx-auto">
+    <a className="font-mono py-2 text-teal-700 hover:bg-teal-500 hover:text-white" href="https://www.linkedin.com/in/solveig-utheim-aune-3705341a1/" target="_blank" rel="noopener noreferrer">LinkedIn Profile</a>
         <p className="font-mono text-2xl py-2"> Education and Experience </p>
         <div className="flex flex-col my-8">
           <AcademicCapIcon className="h-12 w-12 text-gray-800 place-self-end mx-36" />
@@ -75,18 +58,9 @@ function Home() {
           </p>
         </div>
       </div>
-
-      <Gallery className="Art Projects" />
-      <div className="justify-center align-center justify-items-center">
-        <footer className="relative w-full h-32 bg-[#adb0bf] ">
-          <p className="tracking-wide text-gray-800 italic pt-14 ">
-            PSST! Follow me on instagram:{" "}
-            <a href="http://instagram.com/wonkysketch">@wonkysketch</a>
-          </p>
-        </footer>
-      </div>
     </div>
   );
 }
 
-export default Home;
+export default Resume;
+    
