@@ -1,7 +1,7 @@
 import { useEffect } from "react";
 import { portfolio } from "../data/portfolio";
-import Title from "../style";
-import { useScroll, useTransform } from "framer-motion";
+// import Title from "../style";
+// import { useScroll, useTransform } from "framer-motion";
 
 function Portfolio() {
   useEffect(() => {
@@ -12,12 +12,13 @@ function Portfolio() {
     };
   }, []);
 
-   const { scrollXProgress } = useScroll();
-  const x = useTransform(scrollXProgress, [0, 1], [0, 600]);
+  // const { scrollXProgress } = useScroll();
+  // const x = useTransform(scrollXProgress, [0, 1], [0, 600]);
   return (
     <>
-      <Title style={{ x }}>PORTFOLIO</Title>
-
+    <div className="py-8 flex justify-center">
+      <h1 className="text-2xl md:text-6xl font-bold ">Art portfolio</h1>
+    </div>
       <ul className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-2 gap-4 py-16">
         {portfolio.map((item) => (
           <li key={item.file} className="p-8">

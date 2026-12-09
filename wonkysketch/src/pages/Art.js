@@ -1,6 +1,6 @@
-import React, { useState } from "react";
-import Title from "../style";
-import { useScroll, useTransform } from "framer-motion";
+
+// import Title from "../style";
+// import { useScroll, useTransform } from "framer-motion";
 
 import burnoutWoman from "../images/burnout_woman.jpg";
 import scan1 from "../images/scan1.JPG";
@@ -56,11 +56,10 @@ const artwork = [
 ];
 
 function Art() {
-  const { scrollXProgress } = useScroll();
-  const x = useTransform(scrollXProgress, [0, 1], [0, 600]);
+  // const { scrollXProgress } = useScroll();
+  // const x = useTransform(scrollXProgress, [0, 1], [0, 600]);
   return (
     <>
-      <Title style={{ x }}>ARTWORK</Title>
 
       <div className="overflow-x-scroll h-full flex absolute">
         {artwork.map((art) => (
